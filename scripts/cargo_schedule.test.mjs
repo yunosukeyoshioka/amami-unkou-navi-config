@@ -5,7 +5,7 @@ import {
   buildAmamiKaiunSchedule,
   buildKaniyakuCargoSchedule,
   parseKyodoScheduleItems,
-  requireAllSupplySources,
+  carryOverFailedSources,
   findPdfLink,
   parseEffectiveFrom,
   resolvePdfLink,
@@ -95,15 +95,58 @@ test('公式ページの相対URLと全角数字を正規化してPDFリンク�
   );
 });
 
-test('一社でも取得失敗した場合は不完全なJSON更新を許可しない', () => {
-  assert.throws(
-    () =>
-      requireAllSupplySources([
-        { status: 'fulfilled', value: { id: 'kyodo_cargo' } },
-        { status: 'rejected', reason: new Error('official PDF unavailable') },
-      ]),
-    /official PDF unavailable/,
+const SUPPLY_SOURCES = [
+  { id: 'kyodo_cargo', operatorName: '共同組海運', officialUrl: 'https://example.com/k/' },
+  { id: 'amami_kaiun_freight_ferry', operatorName: '奄美海運（貨物取扱あり）', officialUrl: 'https://example.com/a/' },
+];
+const NOW = new Date('2026-12-25T00:30:00+09:00');
+const fulfilledKyodo = {
+  status: 'fulfilled',
+  value: { id: 'kyodo_cargo', departures: [{ date: '2026-12-26' }] },
+};
+const rejected = { status: 'rejected', reason: new Error('official PDF changed') };
+
+test('失敗した会社だけ前回の予定を残し、過去の便は除いて注記する', () => {
+  const previous = [
+    { id: 'kyodo_cargo', departures: [{ date: '2026-12-20' }] },
+    {
+      id: 'amami_kaiun_freight_ferry',
+      note: '公式時刻表・配船表に基づく入港予定です。',
+      departures: [
+        { date: '2026-12-24', note: '予定' },
+        { date: '2026-12-25', note: '予定' },
+      ],
+    },
+  ];
+
+  const { operators, failures } = carryOverFailedSources(
+    [fulfilledKyodo, rejected],
+    SUPPLY_SOURCES,
+    previous,
+    { now: NOW },
   );
+
+  // 成功した会社は今回の結果をそのまま使う。
+  assert.deepEqual(operators[0], fulfilledKyodo.value);
+  assert.deepEqual(operators[1].departures.map((entry) => entry.date), ['2026-12-25']);
+  assert.match(operators[1].note, /前回取得した内容/);
+  assert.match(operators[1].departures[0].note, /前回取得した内容/);
+  assert.deepEqual(failures, ['amami_kaiun_freight_ferry: official PDF changed']);
+});
+
+test('前回のデータが無い会社は予定を作らず取得失敗と案内する', () => {
+  const { operators } = carryOverFailedSources(
+    [fulfilledKyodo, rejected],
+    SUPPLY_SOURCES,
+    [],
+    { now: NOW },
+  );
+
+  assert.equal(operators[1].id, 'amami_kaiun_freight_ferry');
+  assert.equal(operators[1].officialUrl, 'https://example.com/a/');
+  assert.equal(operators[1].status, 'unknown');
+  assert.match(operators[1].note, /取得できませんでした/);
+  assert.deepEqual(operators[1].departures, []);
 });
 
 // 公式PDF（週4便）のテキスト抽出結果から必要な部分を座標つきで再現したもの。

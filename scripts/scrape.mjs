@@ -2,7 +2,7 @@
 // 部分だけを狙って取得し、「通常運行 / 条件付き運行 / 運行見合わせ /
 // 欠航 / 不明」に分類する。ページ全体のキーワード検索だと無関係な航路や
 // FAQ文言まで拾ってしまうため、cheerioでDOM構造を絞り込んでから判定する。
-import { writeFileSync } from 'fs';
+import { writeFileSync, appendFileSync, readFileSync } from 'fs';
 import * as cheerio from 'cheerio';
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { scrapeAdditionalSupplyServices } from './cargo_schedule.mjs';
@@ -1108,7 +1108,17 @@ async function safe(fn, fallbackFactory) {
   }
 }
 
-const [aline, marix, airport, kagoshimaAirport, nahaAirport, alineCargo, supplyServices, busTimetable, powerOutage] = await Promise.all([
+// 前回公開した内容。取得に失敗した会社の予定を引き継ぐために使う。
+function readPreviousOperators() {
+  try {
+    return JSON.parse(readFileSync('transport_status.json', 'utf8')).operators ?? [];
+  } catch (err) {
+    console.error(`previous transport_status.json is unreadable: ${err}`);
+    return [];
+  }
+}
+
+const [aline, marix, airport, kagoshimaAirport, nahaAirport, alineCargo, supply, busTimetable, powerOutage] = await Promise.all([
   safe(scrapeAline, () => ({
     id: 'aline_ferry',
     operatorName: 'マルエーフェリー',
@@ -1168,8 +1178,8 @@ const [aline, marix, airport, kagoshimaAirport, nahaAirport, alineCargo, supplyS
   safe(scrapeAlineCargo, () => []),
   // 各島へ生活物資を運ぶ貨物専用船と、喜界航路の貨客フェリー。
   // 公式時刻表から分かるのは予定であり、入港中とは扱わない。
-  // いずれかの公式情報源が取得できない場合は不完全なJSONで上書きしない。
-  scrapeAdditionalSupplyServices(),
+  // 取得に失敗した会社だけ前回の予定を残し、ほかの更新は止めない。
+  scrapeAdditionalSupplyServices(readPreviousOperators()),
   // 島バス（しまバス）の時刻表。運航状況と違って日々変わるものではないため
   // 取得に失敗しても運航状況の更新自体は止めない。
   safe(scrapeBusTimetable, () => null),
@@ -1181,7 +1191,7 @@ const [aline, marix, airport, kagoshimaAirport, nahaAirport, alineCargo, supplyS
 const output = {
   schemaVersion: 1,
   updatedAt: new Date().toISOString(),
-  operators: [aline, marix, airport, kagoshimaAirport, nahaAirport, ...alineCargo, ...supplyServices],
+  operators: [aline, marix, airport, kagoshimaAirport, nahaAirport, ...alineCargo, ...supply.operators],
 };
 
 writeFileSync('transport_status.json', `${JSON.stringify(output, null, 2)}\n`);
@@ -1201,3 +1211,12 @@ if (powerOutage) {
   console.error('power outage scrape failed entirely; power_outage.json not updated this run');
 }
 console.log(JSON.stringify(output, null, 2));
+
+// 失敗した会社があれば、公開を済ませた後でワークフロー側が失敗扱いにする。
+if (supply.failures.length > 0) {
+  console.error(`supply sources failed:\n${supply.failures.join('\n')}`);
+  if (process.env.GITHUB_OUTPUT) {
+    const ids = supply.failures.map((failure) => failure.split(':')[0]).join(',');
+    appendFileSync(process.env.GITHUB_OUTPUT, `failed_sources=${ids}\n`);
+  }
+}

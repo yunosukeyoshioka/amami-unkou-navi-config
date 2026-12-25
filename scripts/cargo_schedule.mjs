@@ -631,31 +631,87 @@ export async function scrapeAmamiKaiun(baseUrl, options = {}) {
   });
 }
 
-export function requireAllSupplySources(settled) {
-  const failed = settled.find((result) => result.status === 'rejected');
-  if (failed) {
-    throw failed.reason instanceof Error
-      ? failed.reason
-      : new Error(String(failed.reason));
-  }
-  return settled.map((result) => result.value);
+// 取得に失敗した会社は、前回公開した予定のうち今日以降の分だけを残す。
+// 古い内容であることが分かるように注記し、前回分が無ければ予定は作らない。
+export function carryOverFailedSources(
+  settled,
+  sources,
+  previousOperators,
+  { now = new Date() } = {},
+) {
+  const { year, month, day } = tokyoDateParts(now);
+  const today = isoDate(year, month, day);
+  const failures = [];
+  const operators = settled.map((result, index) => {
+    if (result.status === 'fulfilled') return result.value;
+    const source = sources[index];
+    failures.push(`${source.id}: ${result.reason?.message ?? result.reason}`);
+    const previous = previousOperators.find((entry) => entry.id === source.id);
+    if (!previous) {
+      return {
+        ...source,
+        status: 'unknown',
+        note: '予定を取得できませんでした。公式サイトでご確認ください。',
+        departures: [],
+      };
+    }
+    return {
+      ...previous,
+      note: '最新の予定を取得できないため、前回取得した内容です。',
+      departures: previous.departures
+        .filter((entry) => entry.date >= today)
+        .map((entry) => ({
+          ...entry,
+          note: '前回取得した内容に基づく予定です。最新の情報は公式サイトでご確認ください。',
+        })),
+    };
+  });
+  return { operators, failures };
 }
 
-export async function scrapeAdditionalSupplyServices() {
+const KYODO_URL = 'https://www.kyoudougumikaiun.co.jp/';
+const KANIYAKU_URL = 'https://www.kaniyaku.co.jp/passage/';
+const AMAMI_KAIUN_URL = 'https://www.aline-ferry.com/amami/time/';
+
+// scrapeAdditionalSupplyServicesのtasksと同じ順に並べる。
+const SUPPLY_SOURCES = [
+  {
+    id: 'kyodo_cargo',
+    operatorName: '共同組海運',
+    routeName: '貨物船／鹿児島〜奄美',
+    mode: 'cargo',
+    officialUrl: KYODO_URL,
+  },
+  {
+    id: 'kaniyaku_cargo',
+    operatorName: '鹿児島荷役海陸運輸',
+    routeName: '貨物船／鹿児島谷山港〜奄美',
+    mode: 'cargo',
+    officialUrl: KANIYAKU_URL,
+  },
+  {
+    id: 'amami_kaiun_freight_ferry',
+    operatorName: '奄美海運（貨物取扱あり）',
+    routeName: 'フェリーあまみ・きかい／鹿児島〜喜界〜奄美〜徳之島',
+    mode: 'ferry',
+    officialUrl: AMAMI_KAIUN_URL,
+  },
+];
+
+export async function scrapeAdditionalSupplyServices(previousOperators = []) {
   const tasks = [
     (async () => {
-      const baseUrl = 'https://www.kyoudougumikaiun.co.jp/';
-      const html = await fetchText(baseUrl);
-      const url = resolvePdfLink(html, /配船予定表/, baseUrl);
+      const html = await fetchText(KYODO_URL);
+      const url = resolvePdfLink(html, /配船予定表/, KYODO_URL);
       return parseKyodoScheduleItems(await fetchPdfItems(url));
     })(),
     (async () => {
-      const html = await fetchText('https://www.kaniyaku.co.jp/passage/');
+      const html = await fetchText(KANIYAKU_URL);
       return buildKaniyakuCargoSchedule(load(html).text());
     })(),
-    scrapeAmamiKaiun('https://www.aline-ferry.com/amami/time/'),
+    scrapeAmamiKaiun(AMAMI_KAIUN_URL),
   ];
 
   const settled = await Promise.allSettled(tasks);
-  return requireAllSupplySources(settled);
+  return carryOverFailedSources(settled, SUPPLY_SOURCES, previousOperators);
 }

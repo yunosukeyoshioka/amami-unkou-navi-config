@@ -22,6 +22,7 @@ jobs:
         run: npm install
 
       - name: Scrape official status pages
+        id: scrape
         run: npm run scrape
 
       - name: Commit and push if changed
@@ -31,3 +32,9 @@ jobs:
           git add transport_status.json bus_timetable.json power_outage.json
           git diff --cached --quiet || git commit -m "Update transport status"
           git push
+
+      - name: Report failed sources
+        if: steps.scrape.outputs.failed_sources != ''
+        run: |
+          echo "::error::取得に失敗した会社があります（前回のデータを公開中）: ${{ steps.scrape.outputs.failed_sources }}"
+          exit 1
