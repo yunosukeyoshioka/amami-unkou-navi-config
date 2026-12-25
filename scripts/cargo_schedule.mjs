@@ -374,9 +374,9 @@ const KIKAI_PORT_ISLAND = {
 };
 const KIKAI_ROUTE_ISLANDS = ['喜界島', '奄美大島', '徳之島'];
 
-// 週3便運航スケジュール（公式PDF）から復元した寄港地別テンプレート。
-// dayOffsetは「基準日（下り便は平土野入港日、上り便は平土野出港日。
-// いずれも火・木・土）」からの相対日数。
+// 運航スケジュール（公式PDF）から復元した寄港地別テンプレート。
+// dayOffsetは「基準日（下り便は平土野入港日、上り便は平土野出港日）」
+// からの相対日数。
 const KIKAI_DOWN_TEMPLATE = [
   { port: '鹿児島', dayOffset: -1, dep: '17:30' },
   { port: '湾港', dayOffset: 0, arr: '04:30', dep: '05:00' },
@@ -392,31 +392,10 @@ const KIKAI_UP_TEMPLATE = [
   { port: '鹿児島', dayOffset: 1, arr: '08:30' },
 ];
 
-// 奄美海運の運航体制。いずれも寄港地・時刻は同じで、運航日だけが異なる。
-// islandDays は「奄美各島に寄港する日」（基準日）の曜日（日=0）。
-const KIKAI_REGIMES = {
-  weekly3: {
-    islandDays: [2, 4, 6],
-    vessel: 'フェリーきかい',
-    routeName: 'フェリーきかい／鹿児島〜喜界〜奄美〜徳之島',
-    markers: ['フェリーきかい週3便運航スケジュール', '月・水・金', '火・木・土'],
-  },
-  // 公式PDFには「フェリーあまみ・フェリーきかいは4ヶ月毎に下り便・上り便の
-  // 運航船舶を入替え」とあり、どちらがどの便かは特定できないため併記する。
-  weekly4: {
-    islandDays: [2, 3, 5, 6],
-    vessel: 'フェリーあまみ／フェリーきかい',
-    routeName: 'フェリーあまみ・きかい／鹿児島〜喜界〜奄美〜徳之島',
-    markers: [
-      '【下り便】',
-      '【上り便】',
-      '月・火・木・金',
-      '火・水・金・土',
-      '水・木・土・日',
-    ],
-  },
-};
-const KIKAI_COMMON_MARKERS = [
+const KIKAI_VESSELS = ['フェリーあまみ', 'フェリーきかい'];
+const KIKAI_MARKERS = [
+  '【下り便】',
+  '【上り便】',
   '喜界',
   '名瀬',
   '古仁屋',
@@ -432,14 +411,8 @@ const KIKAI_COMMON_MARKERS = [
   '08:30',
 ];
 
-// baseDateFrom（以上）・baseDateBefore（未満）は、基準日（奄美各島寄港日）を
-// 絞り込むISO日付。体制切替日をまたぐ期間に、別々のPDFから作った結果を
-// 重複なくつなぐために使う。
-export function buildAmamiKaiunSchedule(
-  pdfText,
-  { from = new Date(), days = 14, baseDateFrom, baseDateBefore } = {},
-) {
-  const text = asciiDigits(pdfText)
+function normalizeKikaiText(value) {
+  return asciiDigits(value)
     .replace(/[⽉月]/g, '月')
     .replace(/[⽔水]/g, '水')
     .replace(/[⾦金]/g, '金')
@@ -450,25 +423,66 @@ export function buildAmamiKaiunSchedule(
     .replace(/[⼊入]/g, '入')
     .replace(/[：:]/g, ':')
     .replace(/\s+/g, '');
-  const regime = Object.values(KIKAI_REGIMES).find((candidate) =>
-    [...candidate.markers, ...KIKAI_COMMON_MARKERS].every((marker) =>
-      text.includes(marker),
-    ),
-  );
-  if (!regime) {
+}
+
+// 公式PDFの運航日表から、奄美各島に寄港する曜日（日=0）ごとの担当船を読み取る。
+// 表は下り便・上り便の順に上下に並び、船の行ごとに「発の曜日2つ・着の曜日2つ」が
+// 船名の右に並ぶ。割り当ては改定で入れ替わるため固定値にせず、発着の曜日が
+// 1日ずれていること、下り便と上り便の寄港日が一致することまで確認する。
+export function parseKikaiShipDays(items) {
+  const fail = () => {
+    throw new Error('奄美海運の運航日表を読み取れません');
+  };
+  const shipDays = {};
+  for (const vessel of KIKAI_VESSELS) {
+    const rows = items
+      .filter((item) => normalizeKikaiText(item.text) === vessel)
+      .sort((a, b) => b.y - a.y)
+      .map((label) => {
+        const text = items
+          .filter((item) => item.x > label.x && Math.abs(item.y - label.y) <= 4)
+          .sort((a, b) => a.x - b.x)
+          .map((item) => normalizeKikaiText(item.text))
+          .join('');
+        return (text.match(/[日月火水木金土]/g) ?? []).map((day) =>
+          '日月火水木金土'.indexOf(day),
+        );
+      });
+    if (rows.length !== 2 || rows.some((row) => row.length !== 4)) fail();
+    const isNextDay = ([a, b, c, d]) => c === (a + 1) % 7 && d === (b + 1) % 7;
+    if (!rows.every(isNextDay)) fail();
+    const [down, up] = rows;
+    const islandDays = down.slice(2);
+    if (islandDays.join() !== up.slice(0, 2).join()) fail();
+    for (const day of islandDays) {
+      if (shipDays[day]) fail();
+      shipDays[day] = vessel;
+    }
+  }
+  return shipDays;
+}
+
+// baseDateFrom（以上）は、基準日（奄美各島寄港日）を絞り込むISO日付。
+export function buildAmamiKaiunSchedule(
+  pdfItems,
+  { from = new Date(), days = 14, baseDateFrom } = {},
+) {
+  const text = normalizeKikaiText(pdfItems.map((item) => item.text).join(' '));
+  if (!KIKAI_MARKERS.every((marker) => text.includes(marker))) {
     throw new Error('奄美海運の運航ダイヤを確認できません');
   }
+  const shipDays = parseKikaiShipDays(pdfItems);
 
   const departures = [];
   for (const date of dateRange(from, days)) {
-    if (!regime.islandDays.includes(date.getUTCDay())) continue;
+    const vessel = shipDays[date.getUTCDay()];
+    if (!vessel) continue;
     const baseIso = isoDate(
       date.getUTCFullYear(),
       date.getUTCMonth() + 1,
       date.getUTCDate(),
     );
     if (baseDateFrom && baseIso < baseDateFrom) continue;
-    if (baseDateBefore && baseIso >= baseDateBefore) continue;
     for (const [template, labelPrefix] of [
       [KIKAI_DOWN_TEMPLATE, '下り便'],
       [KIKAI_UP_TEMPLATE, '上り便'],
@@ -487,7 +501,7 @@ export function buildAmamiKaiunSchedule(
           index < template.length - 1 ? template[index + 1].port : null;
         const common = {
           operatorName: '奄美海運',
-          vessel: regime.vessel,
+          vessel,
           routeName: '鹿児島〜喜界〜名瀬〜古仁屋〜平土野',
           islands,
           port: stop.port,
@@ -526,7 +540,7 @@ export function buildAmamiKaiunSchedule(
   return operatorResult({
     id: 'amami_kaiun_freight_ferry',
     operatorName: '奄美海運（貨物取扱あり）',
-    routeName: regime.routeName,
+    routeName: 'フェリーあまみ・きかい／鹿児島〜喜界〜奄美〜徳之島',
     mode: 'ferry',
     officialUrl: 'https://www.aline-ferry.com/amami/time/',
     departures,
@@ -601,26 +615,17 @@ export function parseEffectiveFrom(linkText) {
   return isoDate(Number(match[1]), Number(match[2]), Number(match[3]));
 }
 
-// 奄美海運の公式ページは、体制切替の前後で週3便・週4便のPDFを並べて掲載する。
-// 週4便のPDFは適用開始日（リンク文言）より前の日には使えないため、その日以降の
-// 基準日だけを作る。週4便が掲載されていなければ週3便のPDFをそのまま使う。
-// 切替前の週3便PDFは様式が変わっていて読み取れないため、併用しない
-// （読み取れない日の時刻は捏造せず、予定を載せない）。
+// 週4便のPDFは適用開始日（リンク文言）より前の日には使えないため、
+// その日以降の基準日だけを作る。
 export async function scrapeAmamiKaiun(baseUrl, options = {}) {
   const html = await fetchText(baseUrl);
-  const weekly4 = findPdfLink(html, /週4便/, baseUrl);
-  const link = weekly4 ?? findPdfLink(html, /週3便/, baseUrl);
+  const link = findPdfLink(html, /週4便/, baseUrl);
   if (!link) throw new Error('公式ページから配船表PDFを特定できません');
-
-  let baseDateFrom;
-  if (weekly4) {
-    baseDateFrom = parseEffectiveFrom(weekly4.text);
-    if (!baseDateFrom) {
-      throw new Error('奄美海運の週4便の適用開始日を確認できません');
-    }
+  const baseDateFrom = parseEffectiveFrom(link.text);
+  if (!baseDateFrom) {
+    throw new Error('奄美海運の週4便の適用開始日を確認できません');
   }
-  const items = await fetchPdfItems(link.url);
-  return buildAmamiKaiunSchedule(items.map((item) => item.text).join(' '), {
+  return buildAmamiKaiunSchedule(await fetchPdfItems(link.url), {
     ...options,
     baseDateFrom,
   });
