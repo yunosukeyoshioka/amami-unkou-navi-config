@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:09:46.632Z",
+  "updatedAt": "2026-12-26T20:17:48.537Z",
   "operators": [
     {
       "id": "aline_ferry",
@@ -5989,8 +5989,8 @@
       "routeName": "鹿児島空港発着（JAL・JAC他）",
       "mode": "air",
       "hubAirportName": "鹿児島空港",
-      "status": "cancelled",
-      "note": "本日20便中11便に遅延・欠航等があります。",
+      "status": "normal",
+      "note": "本日20便中、欠航はありません。",
       "officialUrl": "https://www.koj-ab.co.jp/flight/today-dom-departure.html",
       "departures": [
         {
@@ -5998,7 +5998,7 @@
           "time": "07:25",
           "actualTime": "07:25",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -6012,7 +6012,7 @@
           "time": "07:40",
           "actualTime": "07:40",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "喜界島"
@@ -6026,7 +6026,7 @@
           "time": "07:45",
           "actualTime": "07:45",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -6038,9 +6038,9 @@
         {
           "label": "3793便 徳之島行き",
           "time": "08:50",
-          "actualTime": "09:05",
-          "status": "delayed",
-          "note": "出発済み",
+          "actualTime": "08:50",
+          "status": "normal",
+          "note": null,
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -6053,8 +6053,8 @@
           "label": "3780便 喜界島発",
           "time": "10:25",
           "actualTime": "10:25",
-          "status": "cancelled",
-          "note": "強風による欠航",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "喜界島"
@@ -6068,7 +6068,7 @@
           "time": "10:35",
           "actualTime": "10:35",
           "status": "normal",
-          "note": "到着済み",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -6082,7 +6082,7 @@
           "time": "11:15",
           "actualTime": "11:15",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "与論島"
@@ -6094,9 +6094,9 @@
         {
           "label": "3792便 徳之島発",
           "time": "11:15",
-          "actualTime": "11:50",
-          "status": "delayed",
-          "note": "到着済み",
+          "actualTime": "11:15",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -6108,9 +6108,9 @@
         {
           "label": "3803便 沖永良部行き",
           "time": "12:55",
-          "actualTime": "13:20",
-          "status": "delayed",
-          "note": "出発済み",
+          "actualTime": "12:55",
+          "status": "normal",
+          "note": null,
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -6124,7 +6124,7 @@
           "time": "13:00",
           "actualTime": "13:00",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -6137,8 +6137,8 @@
           "label": "3785便 喜界島行き",
           "time": "14:20",
           "actualTime": "14:20",
-          "status": "cancelled",
-          "note": "強風による欠航",
+          "status": "normal",
+          "note": null,
           "direction": "departure",
           "islands": [
             "喜界島"
@@ -6150,9 +6150,9 @@
         {
           "label": "3826便 与論発",
           "time": "14:45",
-          "actualTime": "15:10",
-          "status": "delayed",
-          "note": "到着済み",
+          "actualTime": "14:45",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "与論島"
@@ -6166,7 +6166,7 @@
           "time": "15:00",
           "actualTime": "15:00",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -6180,7 +6180,7 @@
           "time": "15:50",
           "actualTime": "15:50",
           "status": "normal",
-          "note": "到着済み",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -6194,7 +6194,7 @@
           "time": "16:05",
           "actualTime": "16:05",
           "status": "normal",
-          "note": "出発済み",
+          "note": null,
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -6206,9 +6206,9 @@
         {
           "label": "3804便 沖永良部発",
           "time": "16:10",
-          "actualTime": "16:45",
-          "status": "delayed",
-          "note": "到着済み",
+          "actualTime": "16:10",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -6221,8 +6221,8 @@
           "label": "3786便 喜界島発",
           "time": "17:05",
           "actualTime": "17:05",
-          "status": "cancelled",
-          "note": "強風による欠航",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "喜界島"
@@ -6234,9 +6234,9 @@
         {
           "label": "3808便 沖永良部発",
           "time": "18:10",
-          "actualTime": "18:40",
-          "status": "delayed",
-          "note": "到着済み",
+          "actualTime": "18:10",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -6248,9 +6248,9 @@
         {
           "label": "3796便 徳之島発",
           "time": "18:35",
-          "actualTime": "19:15",
-          "status": "delayed",
-          "note": "到着済み",
+          "actualTime": "18:35",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -6262,9 +6262,9 @@
         {
           "label": "3798便 徳之島発",
           "time": "20:10",
-          "actualTime": "20:35",
-          "status": "delayed",
-          "note": "到着済み",
+          "actualTime": "20:10",
+          "status": "normal",
+          "note": null,
           "direction": "arrival",
           "islands": [
             "徳之島"
