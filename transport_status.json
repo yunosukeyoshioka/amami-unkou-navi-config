@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:29:35.265Z",
+  "updatedAt": "2026-12-30T08:31:57.321Z",
   "operators": [
     {
       "id": "aline_ferry",
@@ -8,15 +8,15 @@
       "routeName": "鹿児島〜奄美〜沖縄",
       "mode": "ferry",
       "status": "unknown",
-      "note": "通常運航致しております。",
+      "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
       "officialUrl": "https://aline-ferry.com/status/",
       "departures": [
         {
           "label": "下り便 名瀬港 入港",
           "time": "05:00",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -29,8 +29,8 @@
           "label": "下り便 名瀬港 入港",
           "time": "05:00",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -43,8 +43,8 @@
           "label": "下り便 名瀬港 入港",
           "time": "05:00",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -57,8 +57,8 @@
           "label": "下り便 名瀬港 出港",
           "time": "05:50",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -71,8 +71,8 @@
           "label": "下り便 名瀬港 出港",
           "time": "05:50",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -85,8 +85,8 @@
           "label": "下り便 名瀬港 出港",
           "time": "05:50",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -99,8 +99,8 @@
           "label": "上り便 鹿児島新港 入港",
           "time": "08:30",
           "date": "2027-01-01",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島",
@@ -116,8 +116,8 @@
           "label": "上り便 鹿児島新港 入港",
           "time": "08:30",
           "date": "2027-01-03",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島",
@@ -133,8 +133,8 @@
           "label": "上り便 鹿児島新港 入港",
           "time": "08:30",
           "date": "2027-01-05",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島",
@@ -150,8 +150,8 @@
           "label": "下り便 亀徳港 入港",
           "time": "09:10",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -164,8 +164,8 @@
           "label": "下り便 亀徳港 入港",
           "time": "09:10",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -178,8 +178,8 @@
           "label": "下り便 亀徳港 入港",
           "time": "09:10",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -192,8 +192,8 @@
           "label": "下り便 亀徳港 出港",
           "time": "09:40",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -206,8 +206,8 @@
           "label": "下り便 亀徳港 出港",
           "time": "09:40",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -220,8 +220,8 @@
           "label": "下り便 亀徳港 出港",
           "time": "09:40",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -234,8 +234,8 @@
           "label": "下り便 和泊港 入港",
           "time": "11:30",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -248,8 +248,8 @@
           "label": "下り便 和泊港 入港",
           "time": "11:30",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -262,8 +262,8 @@
           "label": "下り便 和泊港 入港",
           "time": "11:30",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -276,8 +276,8 @@
           "label": "下り便 和泊港 出港",
           "time": "12:00",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -290,8 +290,8 @@
           "label": "下り便 和泊港 出港",
           "time": "12:00",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -304,8 +304,8 @@
           "label": "下り便 和泊港 出港",
           "time": "12:00",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -318,8 +318,8 @@
           "label": "上り便 与論港 出港",
           "time": "12:10",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "与論島"
@@ -332,8 +332,8 @@
           "label": "上り便 与論港 出港",
           "time": "12:10",
           "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "与論島"
@@ -346,8 +346,8 @@
           "label": "上り便 与論港 出港",
           "time": "12:10",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "与論島"
@@ -360,8 +360,8 @@
           "label": "下り便 与論港 入港",
           "time": "13:40",
           "date": "2027-01-01",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "与論島"
@@ -374,8 +374,8 @@
           "label": "下り便 与論港 入港",
           "time": "13:40",
           "date": "2027-01-03",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "与論島"
@@ -388,8 +388,8 @@
           "label": "下り便 与論港 入港",
           "time": "13:40",
           "date": "2027-01-05",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "与論島"
@@ -402,8 +402,8 @@
           "label": "上り便 和泊港 入港",
           "time": "14:10",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -416,8 +416,8 @@
           "label": "上り便 和泊港 入港",
           "time": "14:10",
           "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -430,8 +430,8 @@
           "label": "上り便 和泊港 入港",
           "time": "14:10",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -444,8 +444,8 @@
           "label": "上り便 和泊港 出港",
           "time": "14:40",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -458,8 +458,8 @@
           "label": "上り便 和泊港 出港",
           "time": "14:40",
           "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -472,8 +472,8 @@
           "label": "上り便 和泊港 出港",
           "time": "14:40",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -486,8 +486,8 @@
           "label": "上り便 亀徳港 入港",
           "time": "16:30",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -500,8 +500,8 @@
           "label": "上り便 亀徳港 入港",
           "time": "16:30",
           "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -514,8 +514,8 @@
           "label": "上り便 亀徳港 入港",
           "time": "16:30",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -528,8 +528,8 @@
           "label": "上り便 亀徳港 出港",
           "time": "17:00",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -542,8 +542,8 @@
           "label": "上り便 亀徳港 出港",
           "time": "17:00",
           "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -556,8 +556,8 @@
           "label": "上り便 亀徳港 出港",
           "time": "17:00",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -570,8 +570,8 @@
           "label": "下り便 鹿児島新港 出港",
           "time": "18:00",
           "date": "2026-12-31",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島",
@@ -587,8 +587,8 @@
           "label": "下り便 鹿児島新港 出港",
           "time": "18:00",
           "date": "2027-01-02",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島",
@@ -604,8 +604,8 @@
           "label": "下り便 鹿児島新港 出港",
           "time": "18:00",
           "date": "2027-01-04",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島",
@@ -621,8 +621,8 @@
           "label": "上り便 名瀬港 入港",
           "time": "20:30",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -635,8 +635,8 @@
           "label": "上り便 名瀬港 入港",
           "time": "20:30",
           "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -649,8 +649,8 @@
           "label": "上り便 名瀬港 入港",
           "time": "20:30",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -663,22 +663,8 @@
           "label": "上り便 名瀬港 出港",
           "time": "21:20",
           "date": "2026-12-31",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
-          "direction": "departure",
-          "islands": [
-            "奄美大島"
-          ],
-          "isScheduled": false,
-          "departureLocation": "名瀬港",
-          "arrivalLocation": "鹿児島新港"
-        },
-        {
-          "label": "上り便 名瀬港 出港",
-          "time": "21:20",
-          "date": "2027-01-02",
-          "status": "normal",
-          "note": "通常運航致しております。",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -690,9 +676,23 @@
         {
           "label": "上り便 名瀬港 出港",
           "time": "21:20",
+          "date": "2027-01-02",
+          "status": "cancelled",
+          "note": "■12/31(木)鹿児島新港発下り便…欠航 ■1/2(土)那覇港発上り便…欠航",
+          "direction": "departure",
+          "islands": [
+            "奄美大島"
+          ],
+          "isScheduled": false,
+          "departureLocation": "名瀬港",
+          "arrivalLocation": "鹿児島新港"
+        },
+        {
+          "label": "上り便 名瀬港 出港",
+          "time": "21:20",
           "date": "2027-01-04",
-          "status": "conditional",
-          "note": "■12月29日(火)鹿児島新港18：00発/下り便…条件付き",
+          "status": "cancelled",
+          "note": "■12月30日(水)那覇港発上り便…臨時便運航 ■12月31日(木)上り便…欠航",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -708,8 +708,8 @@
       "operatorName": "マリックスライン",
       "routeName": "鹿児島〜奄美〜沖縄",
       "mode": "ferry",
-      "status": "conditional",
-      "note": "2件の寄港地で条件付運航等があります。",
+      "status": "cancelled",
+      "note": "18件の寄港地で条件付運航等があります。",
       "officialUrl": "https://marixline.com/",
       "departures": [
         {
@@ -727,20 +727,6 @@
           "arrivalLocation": "名瀬港"
         },
         {
-          "label": "下り便 名瀬港 入港（予定）",
-          "time": "5:00",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "奄美大島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "鹿児島新港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
           "label": "下り便 名瀬港 出港（予定）",
           "time": "5:50",
           "date": "2027-01-04",
@@ -755,32 +741,6 @@
           "arrivalLocation": "亀徳港"
         },
         {
-          "label": "下り便 名瀬港 出港（予定）",
-          "time": "5:50",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "奄美大島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "名瀬港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 那覇港 出港（予定）",
-          "time": "7:00",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "那覇港",
-          "arrivalLocation": "本部港"
-        },
-        {
           "label": "上り便 那覇港 出港（予定）",
           "time": "7:00",
           "date": "2027-01-05",
@@ -791,30 +751,6 @@
           "isScheduled": true,
           "departureLocation": "那覇港",
           "arrivalLocation": "本部港"
-        },
-        {
-          "label": "上り便 那覇港 出港（予定）",
-          "time": "7:00",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "那覇港",
-          "arrivalLocation": "本部港"
-        },
-        {
-          "label": "上り便 鹿児島新港 入港（予定）",
-          "time": "8:30",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "名瀬港",
-          "arrivalLocation": "鹿児島新港"
         },
         {
           "label": "上り便 鹿児島新港 入港（予定）",
@@ -831,31 +767,7 @@
         {
           "label": "上り便 本部港 入港（予定）",
           "time": "9:00",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "那覇港",
-          "arrivalLocation": "本部港"
-        },
-        {
-          "label": "上り便 本部港 入港（予定）",
-          "time": "9:00",
           "date": "2027-01-05",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "那覇港",
-          "arrivalLocation": "本部港"
-        },
-        {
-          "label": "上り便 本部港 入港（予定）",
-          "time": "9:00",
-          "date": "2027-01-03",
           "status": "unknown",
           "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
           "direction": "arrival",
@@ -879,32 +791,6 @@
           "arrivalLocation": "亀徳港"
         },
         {
-          "label": "下り便 亀徳港 入港（予定）",
-          "time": "9:10",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "名瀬港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 本部港 出港（予定）",
-          "time": "9:20",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "与論港"
-        },
-        {
           "label": "上り便 本部港 出港（予定）",
           "time": "9:20",
           "date": "2027-01-05",
@@ -917,35 +803,9 @@
           "arrivalLocation": "与論港"
         },
         {
-          "label": "上り便 本部港 出港（予定）",
-          "time": "9:20",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "与論港"
-        },
-        {
           "label": "下り便 亀徳港 出港（予定）",
           "time": "9:40",
           "date": "2027-01-04",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "亀徳港",
-          "arrivalLocation": "和泊港"
-        },
-        {
-          "label": "下り便 亀徳港 出港（予定）",
-          "time": "9:40",
-          "date": "2027-01-02",
           "status": "unknown",
           "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
           "direction": "departure",
@@ -971,51 +831,9 @@
           "arrivalLocation": "和泊港"
         },
         {
-          "label": "下り便 和泊港 入港（予定）",
-          "time": "11:30",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "沖永良部島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "亀徳港",
-          "arrivalLocation": "和泊港"
-        },
-        {
-          "label": "上り便 与論港 入港（予定）",
-          "time": "11:50",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "与論島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "与論港"
-        },
-        {
           "label": "上り便 与論港 入港（予定）",
           "time": "11:50",
           "date": "2027-01-05",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "与論島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "与論港"
-        },
-        {
-          "label": "上り便 与論港 入港（予定）",
-          "time": "11:50",
-          "date": "2027-01-03",
           "status": "unknown",
           "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
           "direction": "arrival",
@@ -1041,34 +859,6 @@
           "arrivalLocation": "与論港"
         },
         {
-          "label": "下り便 和泊港 出港（予定）",
-          "time": "12:00",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "沖永良部島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "与論港"
-        },
-        {
-          "label": "上り便 与論港 出港（予定）",
-          "time": "12:10",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "与論島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "与論港",
-          "arrivalLocation": "和泊港"
-        },
-        {
           "label": "上り便 与論港 出港（予定）",
           "time": "12:10",
           "date": "2027-01-05",
@@ -1083,37 +873,9 @@
           "arrivalLocation": "和泊港"
         },
         {
-          "label": "上り便 与論港 出港（予定）",
-          "time": "12:10",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "与論島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "与論港",
-          "arrivalLocation": "和泊港"
-        },
-        {
           "label": "下り便 与論港 入港（予定）",
           "time": "13:40",
           "date": "2027-01-04",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "与論島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "与論港"
-        },
-        {
-          "label": "下り便 与論港 入港（予定）",
-          "time": "13:40",
-          "date": "2027-01-02",
           "status": "unknown",
           "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
           "direction": "arrival",
@@ -1141,20 +903,6 @@
         {
           "label": "上り便 和泊港 入港（予定）",
           "time": "14:10",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "沖永良部島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "与論港",
-          "arrivalLocation": "和泊港"
-        },
-        {
-          "label": "上り便 和泊港 入港（予定）",
-          "time": "14:10",
           "date": "2027-01-05",
           "status": "unknown",
           "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
@@ -1167,348 +915,564 @@
           "arrivalLocation": "和泊港"
         },
         {
-          "label": "下り便 与論港 出港（予定）",
-          "time": "14:10",
-          "date": "2027-01-02",
+          "label": "上り便 和泊港 出港（予定）",
+          "time": "14:40",
+          "date": "2027-01-05",
           "status": "unknown",
           "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "departure",
+          "islands": [
+            "沖永良部島"
+          ],
+          "isScheduled": true,
+          "departureLocation": "和泊港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "上り便 亀徳港 入港（予定）",
+          "time": "16:30",
+          "date": "2027-01-05",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "arrival",
+          "islands": [
+            "徳之島"
+          ],
+          "isScheduled": true,
+          "departureLocation": "和泊港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "下り便 本部港 入港（予定）",
+          "time": "16:40",
+          "date": "2027-01-04",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "arrival",
+          "islands": [],
+          "isScheduled": true,
+          "departureLocation": "与論港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "上り便 亀徳港 出港（予定）",
+          "time": "17:00",
+          "date": "2027-01-05",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "departure",
+          "islands": [
+            "徳之島"
+          ],
+          "isScheduled": true,
+          "departureLocation": "亀徳港",
+          "arrivalLocation": "名瀬港"
+        },
+        {
+          "label": "下り便 本部港 出港（予定）",
+          "time": "17:10",
+          "date": "2027-01-04",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "departure",
+          "islands": [],
+          "isScheduled": true,
+          "departureLocation": "本部港",
+          "arrivalLocation": "那覇港"
+        },
+        {
+          "label": "下り便 鹿児島新港 出港（予定）",
+          "time": "18:00",
+          "date": "2027-01-05",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "departure",
+          "islands": [],
+          "isScheduled": true,
+          "departureLocation": "鹿児島新港",
+          "arrivalLocation": "名瀬港"
+        },
+        {
+          "label": "下り便 那覇港 入港（予定）",
+          "time": "19:00",
+          "date": "2027-01-04",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "arrival",
+          "islands": [],
+          "isScheduled": true,
+          "departureLocation": "本部港",
+          "arrivalLocation": "那覇港"
+        },
+        {
+          "label": "上り便 名瀬港 入港（予定）",
+          "time": "20:30",
+          "date": "2027-01-05",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "arrival",
+          "islands": [
+            "奄美大島"
+          ],
+          "isScheduled": true,
+          "departureLocation": "亀徳港",
+          "arrivalLocation": "名瀬港"
+        },
+        {
+          "label": "上り便 名瀬港 出港（予定）",
+          "time": "21:20",
+          "date": "2027-01-05",
+          "status": "unknown",
+          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "direction": "departure",
+          "islands": [
+            "奄美大島"
+          ],
+          "isScheduled": true,
+          "departureLocation": "名瀬港",
+          "arrivalLocation": "鹿児島新港"
+        },
+        {
+          "label": "上り便 那覇港 出港",
+          "time": "1/1 07:00",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "departure",
+          "islands": [],
+          "departureLocation": "那覇港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "上り便 本部港 入港",
+          "time": "1/1 09:00",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "arrival",
+          "islands": [],
+          "departureLocation": "那覇港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "上り便 本部港 出港",
+          "time": "1/1 09:20",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "departure",
+          "islands": [],
+          "departureLocation": "本部港",
+          "arrivalLocation": "与論港"
+        },
+        {
+          "label": "上り便 与論港 入港",
+          "time": "1/1 11:50",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "arrival",
+          "islands": [
+            "与論島"
+          ],
+          "departureLocation": "本部港",
+          "arrivalLocation": "与論港"
+        },
+        {
+          "label": "上り便 与論港 出港",
+          "time": "1/1 12:10",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
           "direction": "departure",
           "islands": [
             "与論島"
           ],
-          "isScheduled": true,
-          "departureLocation": "与論港",
-          "arrivalLocation": "本部港"
-        },
-        {
-          "label": "上り便 和泊港 入港（予定）",
-          "time": "14:10",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "沖永良部島"
-          ],
-          "isScheduled": true,
           "departureLocation": "与論港",
           "arrivalLocation": "和泊港"
         },
         {
-          "label": "上り便 和泊港 出港（予定）",
-          "time": "14:40",
+          "label": "上り便 和泊港 入港",
+          "time": "1/1 14:10",
           "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "arrival",
           "islands": [
             "沖永良部島"
           ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 和泊港 出港（予定）",
-          "time": "14:40",
-          "date": "2027-01-05",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "沖永良部島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 和泊港 出港（予定）",
-          "time": "14:40",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "沖永良部島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 亀徳港 入港（予定）",
-          "time": "16:30",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 亀徳港 入港（予定）",
-          "time": "16:30",
-          "date": "2027-01-05",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "上り便 亀徳港 入港（予定）",
-          "time": "16:30",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "和泊港",
-          "arrivalLocation": "亀徳港"
-        },
-        {
-          "label": "下り便 本部港 入港（予定）",
-          "time": "16:40",
-          "date": "2027-01-04",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
           "departureLocation": "与論港",
-          "arrivalLocation": "本部港"
+          "arrivalLocation": "和泊港"
         },
         {
-          "label": "下り便 本部港 入港（予定）",
-          "time": "16:40",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "与論港",
-          "arrivalLocation": "本部港"
-        },
-        {
-          "label": "上り便 亀徳港 出港（予定）",
-          "time": "17:00",
+          "label": "上り便 和泊港 出港",
+          "time": "1/1 14:40",
           "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "departure",
+          "islands": [
+            "沖永良部島"
+          ],
+          "departureLocation": "和泊港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "上り便 亀徳港 入港",
+          "time": "1/1 16:30",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "arrival",
+          "islands": [
+            "徳之島"
+          ],
+          "departureLocation": "和泊港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "上り便 亀徳港 出港",
+          "time": "1/1 17:00",
+          "date": "2027-01-01",
+          "status": "cancelled",
+          "note": "欠航",
           "direction": "departure",
           "islands": [
             "徳之島"
           ],
-          "isScheduled": true,
           "departureLocation": "亀徳港",
           "arrivalLocation": "名瀬港"
         },
         {
-          "label": "上り便 亀徳港 出港（予定）",
-          "time": "17:00",
-          "date": "2027-01-05",
+          "label": "下り便 鹿児島新港 出港",
+          "time": "1/1 18:00",
+          "date": "2027-01-01",
           "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "亀徳港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
-          "label": "上り便 亀徳港 出港（予定）",
-          "time": "17:00",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [
-            "徳之島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "亀徳港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
-          "label": "下り便 本部港 出港（予定）",
-          "time": "17:10",
-          "date": "2027-01-04",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "note": "航行経路変更",
           "direction": "departure",
           "islands": [],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "那覇港"
-        },
-        {
-          "label": "下り便 本部港 出港（予定）",
-          "time": "17:10",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "那覇港"
-        },
-        {
-          "label": "下り便 鹿児島新港 出港（予定）",
-          "time": "18:00",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
           "departureLocation": "鹿児島新港",
           "arrivalLocation": "名瀬港"
         },
         {
-          "label": "下り便 鹿児島新港 出港（予定）",
-          "time": "18:00",
+          "label": "上り便 名瀬港 入港",
+          "time": "1/1 20:30",
           "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "鹿児島新港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
-          "label": "下り便 鹿児島新港 出港（予定）",
-          "time": "18:00",
-          "date": "2027-01-05",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "departure",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "鹿児島新港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
-          "label": "下り便 那覇港 入港（予定）",
-          "time": "19:00",
-          "date": "2027-01-04",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "那覇港"
-        },
-        {
-          "label": "下り便 那覇港 入港（予定）",
-          "time": "19:00",
-          "date": "2027-01-02",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [],
-          "isScheduled": true,
-          "departureLocation": "本部港",
-          "arrivalLocation": "那覇港"
-        },
-        {
-          "label": "上り便 名瀬港 入港（予定）",
-          "time": "20:30",
-          "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "status": "cancelled",
+          "note": "欠航",
           "direction": "arrival",
           "islands": [
             "奄美大島"
           ],
-          "isScheduled": true,
           "departureLocation": "亀徳港",
           "arrivalLocation": "名瀬港"
         },
         {
-          "label": "上り便 名瀬港 入港（予定）",
-          "time": "20:30",
-          "date": "2027-01-05",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "奄美大島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "亀徳港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
-          "label": "上り便 名瀬港 入港（予定）",
-          "time": "20:30",
-          "date": "2027-01-03",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
-          "direction": "arrival",
-          "islands": [
-            "奄美大島"
-          ],
-          "isScheduled": true,
-          "departureLocation": "亀徳港",
-          "arrivalLocation": "名瀬港"
-        },
-        {
-          "label": "上り便 名瀬港 出港（予定）",
-          "time": "21:20",
+          "label": "上り便 名瀬港 出港",
+          "time": "1/1 21:20",
           "date": "2027-01-01",
-          "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "status": "cancelled",
+          "note": "欠航",
           "direction": "departure",
           "islands": [
             "奄美大島"
           ],
-          "isScheduled": true,
           "departureLocation": "名瀬港",
           "arrivalLocation": "鹿児島新港"
         },
         {
-          "label": "上り便 名瀬港 出港（予定）",
-          "time": "21:20",
-          "date": "2027-01-05",
+          "label": "下り便 名瀬港 入港",
+          "time": "1/2 05:00",
+          "date": "2027-01-02",
           "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [
+            "奄美大島"
+          ],
+          "departureLocation": "鹿児島新港",
+          "arrivalLocation": "名瀬港"
+        },
+        {
+          "label": "下り便 名瀬港 出港",
+          "time": "1/2 05:50",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
           "direction": "departure",
           "islands": [
             "奄美大島"
           ],
-          "isScheduled": true,
+          "departureLocation": "名瀬港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "上り便 鹿児島新港 入港",
+          "time": "1/2 08:30",
+          "date": "2027-01-02",
+          "status": "cancelled",
+          "note": "欠航",
+          "direction": "arrival",
+          "islands": [],
           "departureLocation": "名瀬港",
           "arrivalLocation": "鹿児島新港"
         },
         {
-          "label": "上り便 名瀬港 出港（予定）",
-          "time": "21:20",
-          "date": "2027-01-03",
+          "label": "下り便 亀徳港 入港",
+          "time": "1/2 09:10",
+          "date": "2027-01-02",
           "status": "unknown",
-          "note": "時刻表に基づく予定です。実際の運航状況は前日以降、公式サイトでご確認ください。",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [
+            "徳之島"
+          ],
+          "departureLocation": "名瀬港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "下り便 亀徳港 出港",
+          "time": "1/2 09:40",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [
+            "徳之島"
+          ],
+          "departureLocation": "亀徳港",
+          "arrivalLocation": "和泊港"
+        },
+        {
+          "label": "上り便 那覇港 出港",
+          "time": "1/2 11:00",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "臨時便",
+          "direction": "departure",
+          "islands": [],
+          "departureLocation": "那覇港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "下り便 和泊港 入港",
+          "time": "1/2 11:30",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [
+            "沖永良部島"
+          ],
+          "departureLocation": "亀徳港",
+          "arrivalLocation": "和泊港"
+        },
+        {
+          "label": "下り便 和泊港 出港",
+          "time": "1/2 12:00",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [
+            "沖永良部島"
+          ],
+          "departureLocation": "和泊港",
+          "arrivalLocation": "与論港"
+        },
+        {
+          "label": "上り便 本部港 入港",
+          "time": "1/2 13:00",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [],
+          "departureLocation": "那覇港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "上り便 本部港 出港",
+          "time": "1/2 13:20",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [],
+          "departureLocation": "本部港",
+          "arrivalLocation": "与論港"
+        },
+        {
+          "label": "下り便 与論港 入港",
+          "time": "1/2 13:40",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [
+            "与論島"
+          ],
+          "departureLocation": "和泊港",
+          "arrivalLocation": "与論港"
+        },
+        {
+          "label": "下り便 与論港 出港",
+          "time": "1/2 14:10",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [
+            "与論島"
+          ],
+          "departureLocation": "与論港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "上り便 与論港 入港",
+          "time": "1/2 15:50",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [
+            "与論島"
+          ],
+          "departureLocation": "本部港",
+          "arrivalLocation": "与論港"
+        },
+        {
+          "label": "上り便 与論港 出港",
+          "time": "1/2 16:10",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [
+            "与論島"
+          ],
+          "departureLocation": "与論港",
+          "arrivalLocation": "和泊港"
+        },
+        {
+          "label": "下り便 本部港 入港",
+          "time": "1/2 16:40",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [],
+          "departureLocation": "与論港",
+          "arrivalLocation": "本部港"
+        },
+        {
+          "label": "下り便 本部港 出港",
+          "time": "1/2 17:10",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [],
+          "departureLocation": "本部港",
+          "arrivalLocation": "那覇港"
+        },
+        {
+          "label": "上り便 亀徳港 入港",
+          "time": "1/2 17:30",
+          "date": "2027-01-02",
+          "status": "conditional",
+          "note": "条件付運航",
+          "direction": "arrival",
+          "islands": [
+            "徳之島"
+          ],
+          "departureLocation": "和泊港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "上り便 亀徳港 出港",
+          "time": "1/2 18:00",
+          "date": "2027-01-02",
+          "status": "conditional",
+          "note": "条件付運航",
+          "direction": "departure",
+          "islands": [
+            "徳之島"
+          ],
+          "departureLocation": "亀徳港",
+          "arrivalLocation": "名瀬港"
+        },
+        {
+          "label": "上り便 和泊港 入港",
+          "time": "1/2 18:10",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "arrival",
+          "islands": [
+            "沖永良部島"
+          ],
+          "departureLocation": "与論港",
+          "arrivalLocation": "和泊港"
+        },
+        {
+          "label": "上り便 和泊港 出港",
+          "time": "1/2 18:40",
+          "date": "2027-01-02",
+          "status": "unknown",
+          "note": "―",
+          "direction": "departure",
+          "islands": [
+            "沖永良部島"
+          ],
+          "departureLocation": "和泊港",
+          "arrivalLocation": "亀徳港"
+        },
+        {
+          "label": "上り便 名瀬港 入港",
+          "time": "1/2 21:30",
+          "date": "2027-01-02",
+          "status": "conditional",
+          "note": "条件付運航",
+          "direction": "arrival",
+          "islands": [
+            "奄美大島"
+          ],
+          "departureLocation": "亀徳港",
+          "arrivalLocation": "名瀬港"
+        },
+        {
+          "label": "上り便 名瀬港 出港",
+          "time": "1/2 22:20",
+          "date": "2027-01-02",
+          "status": "conditional",
+          "note": "条件付運航",
           "direction": "departure",
           "islands": [
             "奄美大島"
           ],
-          "isScheduled": true,
+          "departureLocation": "名瀬港",
+          "arrivalLocation": "鹿児島新港"
+        },
+        {
+          "label": "下り便 那覇港 入港",
+          "time": "1/3 05:00",
+          "date": "2027-01-03",
+          "status": "unknown",
+          "note": "航行経路変更",
+          "direction": "arrival",
+          "islands": [],
+          "departureLocation": "本部港",
+          "arrivalLocation": "那覇港"
+        },
+        {
+          "label": "上り便 鹿児島新港 入港",
+          "time": "1/3 09:30",
+          "date": "2027-01-03",
+          "status": "unknown",
+          "note": "臨時便",
+          "direction": "arrival",
+          "islands": [],
           "departureLocation": "名瀬港",
           "arrivalLocation": "鹿児島新港"
         },
@@ -1965,7 +1929,7 @@
       "mode": "air",
       "hubAirportName": "奄美空港",
       "status": "delayed",
-      "note": "本日40便中1便に遅延・欠航等があります。",
+      "note": "本日40便中14便に遅延・欠航等があります。",
       "officialUrl": "https://amami-airport.co.jp/flight/today",
       "departures": [
         {
@@ -2387,7 +2351,7 @@
           "date": "2026-12-30",
           "actualTime": "10:12",
           "status": "delayed",
-          "note": "ただいま到着",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -2659,7 +2623,7 @@
           "date": "2026-12-30",
           "actualTime": "10:35",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島",
@@ -2764,7 +2728,7 @@
           "date": "2026-12-30",
           "actualTime": "10:45",
           "status": "normal",
-          "note": "ゲートへお越し下さい",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -2862,7 +2826,7 @@
           "date": "2026-12-30",
           "actualTime": "10:50",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -2960,7 +2924,7 @@
           "date": "2026-12-30",
           "actualTime": "10:55",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島",
@@ -3065,7 +3029,7 @@
           "date": "2026-12-30",
           "actualTime": "11:05",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島",
@@ -3153,9 +3117,9 @@
           "label": "3727便 鹿児島発",
           "time": "11:15",
           "date": "2026-12-30",
-          "actualTime": "11:15",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "11:25",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -3169,7 +3133,7 @@
           "date": "2026-12-30",
           "actualTime": "11:15",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -3351,7 +3315,7 @@
           "date": "2026-12-30",
           "actualTime": "11:30",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -3447,9 +3411,9 @@
           "label": "3726便 鹿児島行き",
           "time": "11:45",
           "date": "2026-12-30",
-          "actualTime": "11:45",
-          "status": "normal",
-          "note": "搭乗手続き受付中",
+          "actualTime": "11:55",
+          "status": "delayed",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -3545,9 +3509,9 @@
           "label": "382便 鹿児島行き",
           "time": "11:55",
           "date": "2026-12-30",
-          "actualTime": "11:55",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "12:25",
+          "status": "delayed",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -3645,7 +3609,7 @@
           "date": "2026-12-30",
           "actualTime": "12:05",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -3741,9 +3705,9 @@
           "label": "3729便 鹿児島発",
           "time": "12:45",
           "date": "2026-12-30",
-          "actualTime": "12:45",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "13:05",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -3839,9 +3803,9 @@
           "label": "3728便 鹿児島行き",
           "time": "13:15",
           "date": "2026-12-30",
-          "actualTime": "13:15",
-          "status": "normal",
-          "note": "搭乗手続き受付中",
+          "actualTime": "13:30",
+          "status": "delayed",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -3939,7 +3903,7 @@
           "date": "2026-12-30",
           "actualTime": "13:45",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -4035,9 +3999,9 @@
           "label": "3731便 鹿児島発",
           "time": "14:10",
           "date": "2026-12-30",
-          "actualTime": "14:10",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "14:25",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -4135,7 +4099,7 @@
           "date": "2026-12-30",
           "actualTime": "14:30",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -4231,9 +4195,9 @@
           "label": "203便 大阪(関西)発",
           "time": "14:35",
           "date": "2026-12-30",
-          "actualTime": "14:35",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "14:04",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -4329,9 +4293,9 @@
           "label": "3730便 鹿児島行き",
           "time": "14:40",
           "date": "2026-12-30",
-          "actualTime": "14:40",
-          "status": "normal",
-          "note": "搭乗手続き受付中",
+          "actualTime": "14:50",
+          "status": "delayed",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -4429,7 +4393,7 @@
           "date": "2026-12-30",
           "actualTime": "15:05",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -4527,7 +4491,7 @@
           "date": "2026-12-30",
           "actualTime": "15:15",
           "status": "normal",
-          "note": "定刻",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -4625,7 +4589,7 @@
           "date": "2026-12-30",
           "actualTime": "15:40",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島",
@@ -4713,9 +4677,9 @@
           "label": "2469便 大阪(伊丹)発",
           "time": "15:45",
           "date": "2026-12-30",
-          "actualTime": "15:45",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "16:05",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -4811,9 +4775,9 @@
           "label": "2468便 大阪(伊丹)行き",
           "time": "16:25",
           "date": "2026-12-30",
-          "actualTime": "16:25",
-          "status": "normal",
-          "note": "搭乗手続き受付中",
+          "actualTime": "16:40",
+          "status": "delayed",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -4909,9 +4873,9 @@
           "label": "3836便 喜界島発",
           "time": "16:50",
           "date": "2026-12-30",
-          "actualTime": "16:50",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "17:20",
+          "status": "delayed",
+          "note": "ただいま到着",
           "direction": "arrival",
           "islands": [
             "奄美大島",
@@ -5016,7 +4980,7 @@
           "date": "2026-12-30",
           "actualTime": "17:15",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "奄美大島",
@@ -5119,8 +5083,8 @@
           "label": "3734便 鹿児島行き",
           "time": "17:30",
           "date": "2026-12-30",
-          "actualTime": "17:30",
-          "status": "normal",
+          "actualTime": "17:50",
+          "status": "delayed",
           "note": "搭乗手続き受付中",
           "direction": "departure",
           "islands": [
@@ -5219,7 +5183,7 @@
           "date": "2026-12-30",
           "actualTime": "17:35",
           "status": "normal",
-          "note": "定刻",
+          "note": "遅れ",
           "direction": "arrival",
           "islands": [
             "奄美大島"
@@ -5517,9 +5481,9 @@
           "label": "388便 鹿児島行き",
           "time": "18:15",
           "date": "2026-12-30",
-          "actualTime": "18:15",
-          "status": "normal",
-          "note": "定刻",
+          "actualTime": "18:35",
+          "status": "delayed",
+          "note": "搭乗手続き受付中",
           "direction": "departure",
           "islands": [
             "奄美大島"
@@ -5886,7 +5850,7 @@
       "mode": "air",
       "hubAirportName": "鹿児島空港",
       "status": "delayed",
-      "note": "本日20便中2便に遅延・欠航等があります。",
+      "note": "本日20便中9便に遅延・欠航等があります。",
       "officialUrl": "https://www.koj-ab.co.jp/flight/today-dom-departure.html",
       "departures": [
         {
@@ -5948,9 +5912,9 @@
         {
           "label": "3780便 喜界島発",
           "time": "10:25",
-          "actualTime": "10:30",
+          "actualTime": "10:35",
           "status": "delayed",
-          "note": "遅れ",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "喜界島"
@@ -5964,7 +5928,7 @@
           "time": "10:35",
           "actualTime": "10:35",
           "status": "normal",
-          "note": "定刻",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -5978,7 +5942,7 @@
           "time": "11:15",
           "actualTime": "11:15",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "与論島"
@@ -5990,9 +5954,9 @@
         {
           "label": "3792便 徳之島発",
           "time": "11:15",
-          "actualTime": "11:15",
-          "status": "normal",
-          "note": null,
+          "actualTime": "11:35",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -6006,7 +5970,7 @@
           "time": "12:55",
           "actualTime": "12:55",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -6020,7 +5984,7 @@
           "time": "13:00",
           "actualTime": "13:00",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -6034,7 +5998,7 @@
           "time": "14:20",
           "actualTime": "14:20",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "喜界島"
@@ -6046,9 +6010,9 @@
         {
           "label": "3826便 与論発",
           "time": "14:45",
-          "actualTime": "14:45",
-          "status": "normal",
-          "note": null,
+          "actualTime": "15:00",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "与論島"
@@ -6062,7 +6026,7 @@
           "time": "15:00",
           "actualTime": "15:00",
           "status": "normal",
-          "note": "搭乗手続き受付中",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -6074,9 +6038,9 @@
         {
           "label": "3794便 徳之島発",
           "time": "15:50",
-          "actualTime": "15:50",
-          "status": "normal",
-          "note": null,
+          "actualTime": "15:45",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "徳之島"
@@ -6088,9 +6052,9 @@
         {
           "label": "3797便 徳之島行き",
           "time": "16:05",
-          "actualTime": "16:05",
-          "status": "normal",
-          "note": "搭乗手続き受付中",
+          "actualTime": "16:15",
+          "status": "delayed",
+          "note": "出発済み",
           "direction": "departure",
           "islands": [
             "徳之島"
@@ -6102,9 +6066,9 @@
         {
           "label": "3804便 沖永良部発",
           "time": "16:10",
-          "actualTime": "16:10",
-          "status": "normal",
-          "note": null,
+          "actualTime": "16:30",
+          "status": "delayed",
+          "note": "到着済み",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -6116,9 +6080,9 @@
         {
           "label": "3786便 喜界島発",
           "time": "17:05",
-          "actualTime": "17:05",
-          "status": "normal",
-          "note": null,
+          "actualTime": "17:25",
+          "status": "delayed",
+          "note": "遅れ",
           "direction": "arrival",
           "islands": [
             "喜界島"
@@ -6130,9 +6094,9 @@
         {
           "label": "3808便 沖永良部発",
           "time": "18:10",
-          "actualTime": "18:10",
-          "status": "normal",
-          "note": null,
+          "actualTime": "18:25",
+          "status": "delayed",
+          "note": "遅れ",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -6184,9 +6148,9 @@
         {
           "label": "3866便 与論発",
           "time": "13:10",
-          "actualTime": "13:10",
+          "actualTime": "13:34",
           "status": "normal",
-          "note": null,
+          "note": "手荷物受取済",
           "direction": "arrival",
           "islands": [
             "与論島"
@@ -6198,9 +6162,9 @@
         {
           "label": "0815便 与論行き",
           "time": "13:15",
-          "actualTime": "13:15",
+          "actualTime": "13:19",
           "status": "normal",
-          "note": "バス搭乗",
+          "note": "出発済",
           "direction": "departure",
           "islands": [
             "与論島"
@@ -6212,9 +6176,9 @@
         {
           "label": "3716便 沖永良部発",
           "time": "13:50",
-          "actualTime": "13:50",
+          "actualTime": "13:54",
           "status": "normal",
-          "note": null,
+          "note": "手荷物受取済",
           "direction": "arrival",
           "islands": [
             "沖永良部島"
@@ -6226,9 +6190,9 @@
         {
           "label": "3715便 沖永良部行き",
           "time": "14:35",
-          "actualTime": "14:35",
+          "actualTime": "14:36",
           "status": "normal",
-          "note": "バス搭乗",
+          "note": "出発済",
           "direction": "departure",
           "islands": [
             "沖永良部島"
@@ -6240,9 +6204,9 @@
         {
           "label": "0816便 与論発",
           "time": "15:00",
-          "actualTime": "15:00",
+          "actualTime": "15:26",
           "status": "normal",
-          "note": null,
+          "note": "手荷物受取済",
           "direction": "arrival",
           "islands": [
             "与論島"
